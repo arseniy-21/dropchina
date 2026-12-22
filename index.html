@@ -8,6 +8,200 @@
   <meta name="description" content="DropChina — заказ товаров из Китая и доставка по Беларуси.">
   <title>DropChina — доставка из Китая</title>
   <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  
+/* DROPCHINA — CHINESE DRAGON THEME */
+:root {
+  --bg:#09090d;
+  --panel:#1d171b;
+  --red:#ed242b;
+  --muted:#b8aeb0;
+  --line:#493037;
+  --white:#fff7f2;
+}
+
+html {
+  background:#09090d;
+  scroll-behavior:smooth;
+}
+
+body {
+  position:relative;
+  isolation:isolate;
+  min-height:100vh;
+  overflow-x:hidden;
+  background:
+    radial-gradient(ellipse at 50% 0%,#451015 0%,transparent 48%),
+    linear-gradient(180deg,#100b0e,#09090d 65%,#13090c);
+  color:var(--white);
+}
+
+/* Большой дракон на заднем плане */
+body::before {
+  content:"🐉";
+  position:fixed;
+  z-index:0;
+  pointer-events:none;
+  right:-100px;
+  top:16%;
+  font-size:clamp(260px,65vw,650px);
+  opacity:.075;
+  filter:sepia(1) saturate(4) hue-rotate(310deg);
+  transform:rotate(-15deg);
+}
+
+/* Китайские символы */
+body::after {
+  content:"龍  福  中國  吉祥  龍  福  中國";
+  position:fixed;
+  z-index:0;
+  pointer-events:none;
+  left:-5%;
+  bottom:8%;
+  width:110%;
+  font-family:serif;
+  font-size:clamp(25px,5vw,55px);
+  letter-spacing:15px;
+  white-space:nowrap;
+  color:rgba(255,220,190,.07);
+  transform:rotate(-8deg);
+  text-align:center;
+}
+
+body > * {
+  position:relative;
+  z-index:1;
+}
+
+.top {
+  background:rgba(13,9,12,.88);
+  backdrop-filter:blur(18px);
+  border-bottom:1px solid rgba(237,36,43,.35);
+  box-shadow:0 8px 35px #0008;
+}
+
+.brand {
+  font-size:28px;
+  font-weight:950;
+  letter-spacing:-1px;
+}
+
+.brand span {
+  color:#ff343b;
+  text-shadow:0 0 20px #ed242b66;
+}
+
+main {
+  max-width:590px;
+  padding:30px 17px 55px;
+}
+
+h1 {
+  font-size:clamp(39px,9vw,56px);
+  line-height:1.03;
+  font-weight:950;
+  letter-spacing:-2px;
+  text-shadow:0 8px 35px #0009;
+}
+
+h1 span {
+  color:#ff343b;
+  text-shadow:0 0 30px #ed242b66;
+}
+
+.lead {
+  color:#c3b5b5;
+  line-height:1.65;
+}
+
+.section-title {
+  color:#e7a2a0;
+  letter-spacing:2px;
+}
+
+.card {
+  background:linear-gradient(145deg,#25191ff2,#111015f2);
+  border:1px solid #ffffff13;
+  border-radius:23px;
+  padding:21px;
+  box-shadow:0 18px 42px #0006;
+  position:relative;
+  overflow:hidden;
+}
+
+.card::before {
+  content:"";
+  position:absolute;
+  top:0;
+  left:0;
+  width:65px;
+  height:2px;
+  background:linear-gradient(90deg,#ff3038,transparent);
+}
+
+h2 {
+  font-size:20px;
+}
+
+.choice button {
+  background:linear-gradient(145deg,#2a1b20,#131014);
+  border:1px solid #ffffff18;
+  border-radius:19px;
+  min-height:100px;
+  box-shadow:0 12px 28px #0005;
+}
+
+.choice button.active {
+  border:1px solid #ff3a40;
+  background:linear-gradient(145deg,#64131bcc,#251117);
+  box-shadow:0 0 25px #ed242b33;
+}
+
+input,select,textarea {
+  background:#09090dcc;
+  border:1px solid #ffffff20;
+  border-radius:14px;
+  color:white;
+  padding:15px;
+}
+
+input:focus,select:focus,textarea:focus {
+  border-color:#ed242b;
+  box-shadow:0 0 0 3px #ed242b22;
+}
+
+.btn {
+  background:linear-gradient(110deg,#a90f1b,#ed242b,#ff4a43);
+  border-radius:15px;
+  padding:17px;
+  box-shadow:0 9px 25px #cd192d55;
+  letter-spacing:.5px;
+}
+
+.notice {
+  background:linear-gradient(135deg,#71141c40,#1b1419);
+  border:1px solid #eb393d44;
+  border-radius:16px;
+  padding:15px;
+}
+
+.notice strong {
+  color:white;
+}
+
+.hint {
+  color:#b7a9aa;
+  line-height:1.6;
+}
+
+.link {
+  color:#ff7778;
+}
+
+footer {
+  color:#897d80;
+  letter-spacing:1px;
+}
+
   <style>
     :root {
       --bg:#111118;
