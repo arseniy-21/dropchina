@@ -10,7 +10,7 @@
   <script src="https://telegram.org/js/telegram-web-app.js"></script>
   <style>
   
- {
+:root {
   --bg:#09090d;
   --panel:#1d171b;
   --red:#ed242b;
@@ -35,19 +35,6 @@ body {
   color:var(--white);
 }
 
-/* Большой дракон на заднем плане */
-body::before {
-  content:"🐉";
-  position:fixed;
-  z-index:0;
-  pointer-events:none;
-  right:-100px;
-  top:16%;
-  font-size:clamp(260px,65vw,650px);
-  opacity:.075;
-  filter:sepia(1) saturate(4) hue-rotate(310deg);
-  transform:rotate(-15deg);
-}
 
 /* Китайские символы */
 body::after {
@@ -408,7 +395,22 @@ footer {
     @media(max-width:380px) {
       h1 { font-size:34px; }
       .choice { grid-template-columns:1fr; }
+    
     }
+    /* Большой дракон на заднем плане */
+body::before {
+  content:"🐉";
+  position:fixed;
+  z-index:0;
+  pointer-events:none;
+  right:-100px;
+  top:16%;
+  font-size:clamp(260px,65vw,650px);
+  opacity:.075;
+  filter:sepia(1) saturate(4) hue-rotate(310deg);
+  transform:rotate(-15deg);
+}
+
   </style>
 </head>
 <body>
